@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All About Aell</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-section {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://i.pinimg.com/736x/1e/37/e7/1e37e745058c64fcaa244284317f1178.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="font-poppins bg-white">
+    <!-- Navigation Bar -->
+    <nav class="bg-[#1f2937] text-white py-4 px-6">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="text-xl font-bold">All About Aell</div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#" class="hover:text-gray-300 transition-colors">Home</a>
+                <a href="#" class="hover:text-gray-300 transition-colors">About</a>
+                <a href="#" class="hover:text-gray-300 transition-colors">Service</a>
+                <a href="#" class="hover:text-gray-300 transition-colors">Contact</a>
+                <a href="https://hrt4sm1.github.io/signup/" class="hover:text-gray-300 transition-colors">Logout</a>
+            </div>
+            <!-- Mobile menu button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile menu (hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+            <a href="#" class="block py-2 px-4 hover:bg-gray-700 transition-colors">Home</a>
+            <a href="#" class="block py-2 px-4 hover:bg-gray-700 transition-colors">About</a>
+            <a href="#" class="block py-2 px-4 hover:bg-gray-700 transition-colors">Service</a>
+            <a href="#" class="block py-2 px-4 hover:bg-gray-700 transition-colors">Contact</a>
+            <a href="https://hrt4sm1.github.io/signup/" class="block py-2 px-4 hover:bg-gray-700 transition-colors">Logout</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section py-20 md:py-32 text-white text-center">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Welcome to My Page</h1>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto">Discover exciting stories about me, my wants, and likes!</p>
+        </div>
+    </section>
+
+    <!-- Trips Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Top 3 that would describe me</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1: New York City -->
+                <a href="nyc.html" class="block bg-white rounded-lg shadow-md overflow-hidden transition-transform hover:scale-105">
+                    <div class="h-48 overflow-hidden">
+                        <img 
+                            src="https://i.pinimg.com/736x/20/32/54/203254b9ec32a80b6f987c1a8b21559b.jpg" 
+                            alt="New York City skyline with iconic skyscrapers and bright city lights" 
+                            class="w-full h-full object-cover"
+                        >
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-center">New York City</h3>
+                    </div>
+                </a>
+                
+                <!-- Card 2: Chase Atlantic -->
+                <a href="chase.html" class="block bg-white rounded-lg shadow-md overflow-hidden transition-transform hover:scale-105">
+                    <div class="h-48 overflow-hidden">
+                        <img 
+                            src="https://i.pinimg.com/736x/73/82/9d/73829d99dab891a362fbd91fc6d46a97.jpg" 
+                            alt="Chase Atlantic band performing on stage with dramatic lighting and atmosphere" 
+                            class="w-full h-full object-cover"
+                        >
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-center">Chase Atlantic</h3>
+                    </div>
+                </a>
+                
+                <!-- Card 3: Cars -->
+                <a href="cars.html" class="block bg-white rounded-lg shadow-md overflow-hidden transition-transform hover:scale-105">
+                    <div class="h-48 overflow-hidden">
+                        <img 
+                            src="https://i.pinimg.com/1200x/d1/e3/ab/d1e3ab3a402460017c2144bf9247d0ab.jpg" 
+                            alt="Sports cars with sleek designs and vibrant colors in a showroom setting" 
+                            class="w-full h-full object-cover"
+                        >
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-center">Cars</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Mobile menu toggle functionality
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

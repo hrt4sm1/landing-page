@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New York City - All About Aell</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-section {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://i.pinimg.com/736x/1e/37/e7/1e37e745058c64fcaa244284317f1178.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="font-poppins bg-white">
+    <!-- Navigation Bar -->
+    <nav class="bg-[#1f2937] text-white py-4 px-6">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="text-xl font-bold">All About Aell</div>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-gray-300 transition-colors">Home</a>
+                <a href="#" class="hover:text-gray-300 transition-colors">About</a>
+                <a href="#" class="hover:text-gray-300 transition-colors">Service</a>
+                <a href="#" class="hover:text-gray-300 transition-colors">Contact</a>
+                <a href="#" class="hover:text-gray-300 transition-colors">Logout</a>
+            </div>
+            <!-- Mobile menu button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile menu (hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+            <a href="index.html" class="block py-2 px-4 hover:bg-gray-700 transition-colors">Home</a>
+            <a href="#" class="block py-2 px-4 hover:bg-gray-700 transition-colors">About</a>
+            <a href="#" class="block py-2 px-4 hover:bg-gray-700 transition-colors">Service</a>
+            <a href="#" class="block py-2 px-4 hover:bg-gray-700 transition-colors">Contact</a>
+            <a href="#" class="block py-2 px-4 hover:bg-gray-700 transition-colors">Logout</a>
+        </div>
+    </nav>
+
+    <!-- Back Button -->
+    <div class="container mx-auto px-4 py-6">
+        <a href="index.html" class="inline-flex items-center text-[#1f2937] hover:text-gray-600 transition-colors">
+            <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+            </svg>
+            Back to Home
+        </a>
+    </div>
+
+    <!-- Content Section -->
+    <section class="py-8 bg-white">
+        <div class="container mx-auto px-4">
+            <h1 class="text-3xl md:text-4xl font-bold text-center mb-8">New York City</h1>
+            
+            <!-- Enlarged Image -->
+            <div class="mb-8 rounded-lg overflow-hidden shadow-lg">
+                <img 
+                    src="https://i.pinimg.com/736x/20/32/54/203254b9ec32a80b6f987c1a8b21559b.jpg" 
+                    alt="New York City skyline with iconic skyscrapers and bright city lights" 
+                    class="w-full h-auto object-cover"
+                >
+            </div>
+            
+            <!-- Description -->
+            <div class="max-w-3xl mx-auto bg-gray-50 p-6 rounded-lg shadow-sm">
+                <h2 class="text-xl font-semibold mb-4 text-[#1f2937]">Why I Love New York City</h2>
+                <p class="text-gray-700 leading-relaxed">
+                    I love New York City because it feels like a thousand worlds in one place. The energy never dies, people move fast but dreams move faster. Every corner has its own story—skyscrapers that remind you to aim high, little coffee shops that make you pause, and strangers who somehow make you feel less alone. It's chaotic, loud, and unapologetic, but that's what makes it beautiful. NYC teaches you that you can be anyone, do anything, and belong everywhere, all at once.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Mobile menu toggle functionality
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
